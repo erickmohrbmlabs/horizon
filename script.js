@@ -1,20 +1,6 @@
 // Smooth scroll para links internos
 document.addEventListener('DOMContentLoaded', function() {
-    // Adicionar funcionalidade aos botões de CTA
-    const ctaButtons = document.querySelectorAll('.btn-primary');
-    
-    ctaButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            // Aqui você pode adicionar a integração com seu sistema de pagamento
-            // Por exemplo: redirecionar para checkout, abrir modal, etc.
-            
-            // Exemplo de ação (substitua pela sua lógica de checkout)
-            alert('Redirecionando para o checkout...\n\nEm breve você será direcionado para finalizar sua compra!');
-            
-            // Exemplo de redirecionamento (descomente e ajuste conforme necessário)
-            // window.location.href = 'https://seu-link-de-checkout.com';
-        });
-    });
+    // Botões agora redirecionam diretamente via href, sem JavaScript
 
     // Animação suave ao fazer scroll
     const observerOptions = {
