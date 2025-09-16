@@ -79,6 +79,13 @@ body {
     transition: all 0.3s ease;
     display: inline-block;
     text-decoration: none;
+    margin-bottom: 1rem;
+}
+
+/* Evitar conflito visual com widget Hotmart */
+.hotmart__button-checkout.btn-primary {
+    position: relative;
+    z-index: 1;
 }
 
 .btn-primary:hover {
@@ -92,12 +99,21 @@ body {
     font-size: 1.25rem;
 }
 
-.price {
-    margin-top: 1rem;
-    font-size: 1.1rem;
+.price-hero {
+    margin-top: 1.5rem;
+    text-align: left;
 }
 
-.price-value {
+.old-price-hero {
+    display: block;
+    text-decoration: line-through;
+    opacity: 0.7;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.new-price-hero {
+    display: block;
     color: #e9b66e;
     font-size: 1.5rem;
     font-weight: 700;
