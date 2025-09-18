@@ -138,6 +138,242 @@ body {
     transform: scale(1.05);
 }
 
+/* Target Audience Section */
+.target-audience {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.target-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.target-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.target-item:hover {
+    transform: translateY(-3px);
+}
+
+.target-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.target-item p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+}
+
+.target-cta {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.target-urgency {
+    font-size: 1.25rem;
+    color: #030035;
+    margin-bottom: 2rem;
+}
+
+/* About Me Section */
+.about-me {
+    padding: 4rem 0;
+    background: white;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-image {
+    text-align: center;
+}
+
+.creator-photo {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.creator-photo:hover {
+    transform: scale(1.05);
+}
+
+.about-text h3 {
+    font-size: 1.75rem;
+    color: #030035;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    color: #444;
+}
+
+.about-benefits {
+    list-style: none;
+    margin: 1.5rem 0;
+    padding: 0;
+}
+
+.about-benefits li {
+    font-size: 1.1rem;
+    margin: 0.75rem 0;
+    color: #333;
+}
+
+.about-guarantee {
+    background: linear-gradient(135deg, #e9b66e, #d4a05a);
+    color: #030035;
+    padding: 1.5rem;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* Method Steps Section */
+.method-steps {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #030035 0%, #1a1a4a 100%);
+    color: white;
+}
+
+.method-steps .section-title {
+    color: #e9b66e;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.step-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid rgba(233, 182, 110, 0.3);
+    transition: all 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    border-color: #e9b66e;
+    box-shadow: 0 10px 25px rgba(233, 182, 110, 0.2);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: #e9b66e;
+    color: #030035;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin: 0 auto 1.5rem;
+}
+
+.step-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #e9b66e;
+}
+
+.step-card p {
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* Urgency Section */
+.urgency {
+    padding: 3rem 0;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a5a);
+    color: white;
+}
+
+.urgency-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.urgency h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.urgency p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.urgency-stats {
+    margin: 2rem 0;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #fff200;
+}
+
+.stat-text {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.urgency-action {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 2rem !important;
+}
+
 /* Benefits Section */
 .benefits {
     padding: 4rem 0;
@@ -271,7 +507,15 @@ body {
 
 .cta-content p {
     font-size: 1.25rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
+}
+
+.cta-subtitle {
+    font-size: 1.1rem;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem !important;
 }
 
 .cta-price {
@@ -288,6 +532,24 @@ body {
 .new-price {
     font-size: 2rem;
     font-weight: 700;
+}
+
+.discount-badge {
+    background: #ff6b6b;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 1rem;
+    display: inline-block;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
 }
 
 .instagram-link {
@@ -327,6 +589,31 @@ body {
 
 /* Responsividade */
 @media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .target-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .urgency-box {
+        padding: 2rem 1rem;
+    }
+    
+    .urgency h2 {
+        font-size: 1.5rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
     .hero .container {
         grid-template-columns: 1fr;
         text-align: center;
@@ -380,5 +667,18 @@ body {
     .mockup-placeholder {
         padding: 2rem 1rem;
         font-size: 1.5rem;
+    }
+    
+    .target-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .about-text h3 {
+        font-size: 1.5rem;
+    }
+    
+    .about-benefits li {
+        font-size: 1rem;
     }
 }
